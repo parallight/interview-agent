@@ -1,0 +1,21 @@
+{
+  "_note": "离线样例数据，课上没有联网检索时使用。内容为教学示意，不代表任何真实公司的招聘信息。",
+  "job_requirements": [
+    {"title": "Agent 工程师 · 招聘要求汇总（样例）", "url": "https://example.com/jobs/agent-engineer", "date": "2026-11-20",
+     "snippet": "熟悉 function calling / MCP；有 RAG 落地经验；能搭评测集并做回归；了解 vLLM 部署；能把失败案例转成改进。", "score": 0.92},
+    {"title": "FDE 前线部署工程师（样例）", "url": "https://example.com/jobs/fde", "date": "2026-11-18",
+     "snippet": "驻场理解业务，把需求拆成可交付的 Agent；权限、审计、监控；能和客户解释模型的边界。", "score": 0.81},
+    {"title": "推理部署工程师（样例）", "url": "https://example.com/jobs/infra", "date": "2026-11-15",
+     "snippet": "vLLM / SGLang；量化；吞吐与延迟优化；成本核算。", "score": 0.74}
+  ],
+  "tech": [
+    {"title": "Agent 评测入门：为什么一次跑通不算数（样例）", "url": "https://example.com/blog/agent-eval", "date": "2026-10-30",
+     "snippet": "Agent 有随机性，每次改动都要整套题重跑；指标至少包括正确率、延迟、成本。", "score": 0.88},
+    {"title": "流式 TTS：按句合成降低首句延迟（样例）", "url": "https://example.com/blog/streaming-tts", "date": "2026-09-12",
+     "snippet": "用户感知的速度由第一句话决定；LLM 流式输出，凑满一句就送去合成。", "score": 0.77}
+  ],
+  "company": [
+    {"title": "云帆科技（虚构）公司简介", "url": "https://example.com/company/yunfan", "date": "2026-08-01",
+     "snippet": "虚构公司，用于课堂演示。", "score": 0.5}
+  ]
+}

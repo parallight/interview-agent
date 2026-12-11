@@ -1,0 +1,27 @@
+{
+  "agent_engineer": {
+    "title": "Agent 工程师",
+    "focus": ["工具调用与 function calling", "Agent 循环与失败处理", "检索增强 RAG", "评测与回归", "上下文与记忆"],
+    "keywords": ["agent", "tool", "function calling", "rag", "检索", "评测", "prompt", "上下文", "记忆", "llm"]
+  },
+  "fde": {
+    "title": "前线部署工程师（FDE）",
+    "focus": ["把客户需求拆成可交付的 Agent", "数据接入与权限", "上线与监控", "和客户沟通取舍"],
+    "keywords": ["客户", "部署", "权限", "监控", "交付", "api", "数据"]
+  },
+  "llm_infra": {
+    "title": "推理部署工程师",
+    "focus": ["vLLM 与批处理", "量化", "延迟与吞吐", "成本"],
+    "keywords": ["vllm", "量化", "延迟", "吞吐", "gpu", "kv cache", "batch"]
+  },
+  "backend": {
+    "title": "后端工程师",
+    "focus": ["接口设计", "数据库与索引", "缓存", "并发与一致性"],
+    "keywords": ["api", "数据库", "索引", "缓存", "并发", "事务"]
+  },
+  "product_manager": {
+    "title": "AI 产品经理",
+    "focus": ["用户问题定义", "指标设计", "AI 能力边界", "迭代取舍"],
+    "keywords": ["用户", "指标", "需求", "场景", "取舍", "体验"]
+  }
+}

@@ -1,0 +1,6 @@
+httpx>=0.27
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# 可选：本地语音识别（不配 ASR_BASE_URL 时使用）
+# faster-whisper>=1.0

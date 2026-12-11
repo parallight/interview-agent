@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的 AI 面试官</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="title">我的 AI 面试官</h1>
+    <span id="badge"></span>
+  </header>
+
+  <main>
+    <section id="setup">
+      <label>岗位 <select id="role"></select></label>
+      <textarea id="resume" rows="5" placeholder="粘贴你的简历（请先删掉手机号和住址）。不填就用虚构示例简历。"></textarea>
+      <button id="start">开始面试</button>
+      <p class="hint">简历只在本次会话中使用；点「删除我的数据」立即清除。</p>
+    </section>
+
+    <section id="chat" hidden>
+      <div id="log"></div>
+      <form id="form">
+        <textarea id="input" rows="2" placeholder="输入回答（代码题请用 ``` 包起来）。Ctrl/⌘+Enter 发送"></textarea>
+        <div class="row">
+          <button type="button" id="mic" title="按一下开始录音，再按一下结束">🎙 语音回答</button>
+          <label class="toggle"><input type="checkbox" id="speak" /> 朗读面试官</label>
+          <label class="toggle"><input type="checkbox" id="showTrace" /> 显示每一步</label>
+          <button type="submit">发送</button>
+        </div>
+      </form>
+      <div class="row tools">
+        <button id="end">结束并看能力分析</button>
+        <button id="share">生成分享链接</button>
+        <button id="forget" class="danger">删除我的数据</button>
+      </div>
+      <pre id="profile" hidden></pre>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

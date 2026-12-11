@@ -1,0 +1,19 @@
+{
+  "qa": [
+    {"id": "qa-agent-1", "role": "agent_engineer", "difficulty": "medium", "question": "你做的工单助手里，如果模型调用工具时参数填错了，你的程序会怎么处理？请具体说一次你遇到的情况。", "focus": "Agent 循环与失败处理"},
+    {"id": "qa-agent-2", "role": "agent_engineer", "difficulty": "medium", "question": "你怎么证明一次 prompt 修改让系统变好了，而不是碰巧这次跑得好？", "focus": "评测与回归"},
+    {"id": "qa-agent-3", "role": "agent_engineer", "difficulty": "hard", "question": "知识库问答里召回了 20 段文档，上下文放不下，你会怎么排序和裁剪？", "focus": "检索增强 RAG"},
+    {"id": "qa-fde-1", "role": "fde", "difficulty": "medium", "question": "客户想让 Agent 直接写他们的 ERP，你会先确认哪三件事？", "focus": "数据接入与权限"},
+    {"id": "qa-infra-1", "role": "llm_infra", "difficulty": "medium", "question": "同一张 H100 上，怎么在不明显增加延迟的前提下让并发翻倍？", "focus": "vLLM 与批处理"},
+    {"id": "qa-backend-1", "role": "backend", "difficulty": "medium", "question": "日均 50 万请求的工单系统，哪一个查询最先成为瓶颈？你怎么发现它的？", "focus": "数据库与索引"},
+    {"id": "qa-pm-1", "role": "product_manager", "difficulty": "medium", "question": "你会用什么指标判断一个 AI 面试官对候选人是有用的？", "focus": "指标设计"}
+  ],
+  "code": [
+    {"id": "code-1", "role": "*", "difficulty": "easy", "question": "写一个函数 `dedupe(items)`：去掉列表里的重复元素，保留第一次出现的顺序。", "focus": "基础编码", "entry": "dedupe",
+     "tests": [{"args": [[3, 1, 3, 2, 1]], "expected": [3, 1, 2]}, {"args": [[]], "expected": []}, {"args": [["a", "a"]], "expected": ["a"]}]},
+    {"id": "code-2", "role": "agent_engineer", "difficulty": "medium", "question": "写一个函数 `top_k_chunks(scores, k)`：scores 是 {文档段id: 相关分}，返回分数最高的 k 个 id（分数相同按 id 字典序）。", "focus": "检索增强 RAG", "entry": "top_k_chunks",
+     "tests": [{"args": [{"a": 0.2, "b": 0.9, "c": 0.5}, 2], "expected": ["b", "c"]}, {"args": [{"x": 1, "y": 1}, 1], "expected": ["x"]}, {"args": [{}, 3], "expected": []}]},
+    {"id": "code-3", "role": "*", "difficulty": "medium", "question": "写一个函数 `split_sentences(text)`：按中文或英文句号、问号、感叹号切句，去掉空句。", "focus": "流式语音按句合成", "entry": "split_sentences",
+     "tests": [{"args": ["你好。今天怎么样？Fine!"], "expected": ["你好。", "今天怎么样？", "Fine!"]}, {"args": [""], "expected": []}]}
+  ]
+}
